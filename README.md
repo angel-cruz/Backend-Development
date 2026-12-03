@@ -1,5 +1,5 @@
 # Backend-Development
-build the entire backend for their flagship product, TaskMaster. This API will be the engine that powers the entire application, handling user accounts, project management, and individual tasks.
+Build the entire backend for their flagship product, TaskMaster. This API will be the engine that powers the entire application, handling user accounts, project management, and individual tasks.
 # Project Management API
 
 A beginner-friendly Express 5 and MongoDB API. Users own projects, and projects contain tasks. Passwords are hashed with bcrypt and protected endpoints require a JWT.
