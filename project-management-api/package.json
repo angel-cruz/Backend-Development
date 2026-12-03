@@ -1,0 +1,16 @@
+{
+    "name": "project-management-api",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node --watch server.js"
+    },
+    "dependencies": {
+        "express": "^5.1.0",
+        "mongoose": "^8.0.0",
+        "bcrypt": "^6.0.0",
+        "jsonwebtoken": "^9.0.2",
+        "dotenv": "^16.0.0"
+    }
+}
